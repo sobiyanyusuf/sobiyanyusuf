@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **sobiyanyusuf/sobiyanyusuf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -17,12 +15,13 @@ Here are some ideas to get you started:
 
 ## 👋 Hi hi! I'm Obi
 
+![sobiyanyusuf](img/github-header-banner.png)
 Welcome to my tiny corner of GitHub 👾  
 I'm a developer who codes while listening to music, sipping tea, and pretending to understand the errors on my screen 😌☕
 
 ---
 
-# 🎮 Mini Game: _Guess What Kind of Developer I Am_
+# 🎮 _Guess What Kind of Developer I Am_
 
 Pick one answer below 👇
 
